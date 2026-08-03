@@ -1,4 +1,4 @@
-title: Site with no name
+title: Site With No Name
 author: Dylan McEntyre
 
 description: >
@@ -10,7 +10,6 @@ remote_theme: jekyll/minima@d4d779a
 
 plugins:
   - jekyll-feed
-  - jekyll-seo-tag
 
 sass:
    quiet_deps: true

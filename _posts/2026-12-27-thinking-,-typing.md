@@ -1,5 +1,5 @@
 ---
-title: untitled
+title: thinking, typing
 tags:
 layout: post
 description:

@@ -1,5 +1,5 @@
 title: "Hello"
-     author: Dylan McEntyre
+author: Dylan McEntyre
 
 description: >
                            Tiger got to hunt, bird got to fly; Man got to sit and wonder, Why, why, why? Tiger got to sleep, bird got to land; Man got to tell himself he understand. -Vonnegut, Cats Cradle
@@ -20,7 +20,7 @@ minima:
 
 nav_pages:
 - about.md
-
+-
 #   Hide syndication feed subscription link.
 #     RSS / Atom feed link is always rendered as the last item of social-links
 #     list. Set below key to `true` to not have the link to feed rendered as

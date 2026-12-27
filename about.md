@@ -1,7 +1,7 @@
 ---
 layout: page
-title: About
-permalink: /About/
+title: about
+permalink: /about/
 ---
 ## Who
 me, i don't know who i am

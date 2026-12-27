@@ -1,5 +1,5 @@
 ---
-title: Befoo and Tacos
+title: befoo and tacos
 tags:
 layout: post
 description: 

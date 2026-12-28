@@ -1,26 +1,16 @@
-title: "hello"
-description: >
-                           Tiger got to hunt, bird got to fly; Man got to sit and wonder, Why, why, why? Tiger got to sleep, bird got to land; Man got to tell himself he understand. -Vonnegut, Cats Cradle
-
-#minima specifics
-
-remote_theme: jekyll/minima@d4d779a
-
+---
+title: 'hello'
+description: "Tiger got to hunt, bird got to fly; Man got to sit and wonder, Why, why, why? Tiger got to sleep, bird got to land; Man got to tell himself he understand. -Vonnegut, Cats Cradle\n"
+remote_theme: 'jekyll/minima@d4d779a'
 plugins:
-  - jekyll-feed
-
+  - 'jekyll-feed'
 sass:
-   quiet_deps: true
-   silence_deprecations: [import]
-
+  quiet_deps: true
+  silence_deprecations:
+    - 'import'
 minima:
-   skin: solarized-light
-
+  skin: 'solarized-light'
 nav_pages:
-- about.md
--
-#   Hide syndication feed subscription link.
-#     RSS / Atom feed link is always rendered as the last item of social-links
-#     list. Set below key to `true` to not have the link to feed rendered as
-#     part of social-links list.
-   hide_site_feed_link: true
+  - 'about.md'
+  - hide_site_feed_link: true
+

@@ -1,7 +1,7 @@
 ---
 title: 'hello'
 description: >
-                 "Tiger got to hunt, bird got to fly; Man got to sit and wonder, Why, why, why? Tiger got to sleep, bird got to land; Man got to tell himself he understand." -Kurt Vonnegut, *Cats Cradle*
+                 "Tiger got to hunt, bird got to fly; Man got to sit and wonder, Why, why, why? Tiger got to sleep, bird got to land; Man got to tell himself he understand." -Kurt Vonnegut, Cats Cradle
 remote_theme: 'jekyll/minima@d4d779a'
 plugins:
   - 'jekyll-feed'

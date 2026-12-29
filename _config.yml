@@ -10,7 +10,7 @@ sass:
   silence_deprecations:
     - 'import'
 minima:
-  skin: 'solarized-dark'
+  skin: 'classic'
 nav_pages:
   - 'about.md'
   - hide_site_feed_link: true
